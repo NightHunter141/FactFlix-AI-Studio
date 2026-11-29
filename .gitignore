@@ -1,0 +1,24 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Blender
+*.blend1
+*.blend2
+*.blend@ 
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*secret*
+*credentials*
+*api_key*
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

@@ -23,7 +23,7 @@
   <a href="#creative-direction">Creative direction</a> •
   <a href="#repository-map">Repository map</a> •
   <a href="#documentation">Documentation</a> •
-  <a href="#roadmap">Roadmap</a>
+  <a href="#project-direction">Project direction</a>
 </p>
 
 ---
@@ -62,14 +62,18 @@ This project is an example of the visual direction FactFlix aims for: engaging s
 
 ```mermaid
 flowchart TD
-    A["💡 Topic / science question"] --> B["Research & script"]
-    B --> C["Hindi narration · Gemini TTS"]
-    C --> D["Blender scene building"]
-    D --> E["Animation & 2D mascot"]
-    E --> F["English captions & sound"]
-    F --> G["📱 Final vertical Short"]
-    style A fill:#172554,stroke:#38bdf8,color:#fff
-    style G fill:#3b0764,stroke:#c084fc,color:#fff
+    A[Topic and supplied mascot artwork] --> B[Research and script]
+    B --> C[Hindi narration with Gemini TTS]
+    C --> D[Speech and pause timing]
+    B --> E[Blender scene design]
+    A --> F[Prepare the 2D mascot]
+    D --> G[English caption timing]
+    E --> H[Animation and scene assembly]
+    F --> H
+    G --> I[Audio and caption finishing]
+    H --> I
+    C --> I
+    I --> J[Final vertical science Short]
 ```
 
 | Stage | What happens |
@@ -80,6 +84,8 @@ flowchart TD
 | **04 · Visualise** | Build environments, objects, and scientific explanations in Blender. |
 | **05 · Animate** | Add purposeful camera movement, scene changes, and the original 2D mascot. |
 | **06 · Finish** | Synchronise English captions, narration, and sound; render the vertical video. |
+
+If GitHub cannot display the Mermaid diagram, the six-stage table above provides the same workflow in a readable format. The diagram is intentionally kept to basic Mermaid flowchart syntax for compatibility.
 
 ## Creative direction
 
@@ -124,6 +130,10 @@ FactFlix-AI-Studio/
 │   │   └── Jupiter_Fall_FactFlix.blend
 │   └── scripts/
 │       └── 03_jupiter_scenes.py
+├── docs/
+│   ├── architecture.md
+│   ├── jupiter-production.md
+│   └── originality-and-attribution.md
 ├── screenshots/
 │   ├── jupiter-final-visuals.jpg
 │   └── jupiter-scene-breakdown.jpg
@@ -147,17 +157,15 @@ The documentation distinguishes session-reported details from independently veri
 
 This repository is the public home for the project and its shareable documentation. It does not claim that every part of the production process is a one-click or fully automated system.
 
-## Roadmap
+## Project direction
 
-- [x] Establish the FactFlix AI Studio project and production concept
-- [x] Develop an AI-assisted narration and Blender video workflow
-- [x] Produce short science visualisations with captions and mascot animation
-- [x] Create a dedicated project structure for production resources
-- [ ] Improve reusable Blender scene and animation components
-- [ ] Expand setup and workflow documentation
-- [ ] Publish selected example scripts and prompts
-- [x] Feature the first finished science Short in the README
-- [ ] Add more production screenshots and finished video examples
+FactFlix is an evolving creative-production project rather than a fixed software release. Future work is guided by three priorities:
+
+- **Stronger visual storytelling:** refine Blender scenes, lighting, camera work, animation, and performance while keeping the workflow practical.
+- **Clearer production documentation:** explain the tools, project files, and important production steps accurately, including limitations and setup requirements.
+- **A richer public showcase:** add selected finished Shorts, scene breakdowns, and reusable examples when they are ready to share.
+
+These are broad project priorities, not a release schedule or a checklist of personal tasks. The focus may change as new videos are produced.
 
 ## Contributing
 

@@ -8,21 +8,21 @@ This document describes the workflow observed during the Jupiter production. It 
 
 ```mermaid
 flowchart TD
-    A["Topic brief + mascot artwork"] --> B["Claude: research assistance and script"]
-    B --> C["factflix-audio MCP"]
-    C --> D["Gemini Schedar: Hindi narration WAV"]
-    A --> E["Mascot layer preparation and 2D rig"]
-    D --> F["Speech/pause timing"]
-    E --> G["Blender mascot performance"]
-    B --> H["Blender scene design"]
-    H --> G
-    F --> I["English phrase-level captions"]
-    G --> J["Blender scene + overlay timeline"]
+    A[Topic brief and supplied mascot artwork] --> B[Claude research and script]
+    B --> C[FactFlix audio MCP]
+    C --> D[Gemini Hindi narration WAV]
+    D --> E[Speech and pause timing]
+    A --> F[Prepare the supplied 2D mascot]
+    B --> G[Blender scene design]
+    E --> H[English phrase-level captions]
+    F --> I[Blender mascot performance]
+    G --> J[Blender scene and overlay assembly]
     I --> J
-    D --> K["Python / NumPy audio mix"]
-    K --> L["Blender sequencer and H.264/AAC export"]
-    J --> L
-    L --> M["Vertical science Short"]
+    H --> J
+    D --> K[Python and NumPy audio mix]
+    J --> L[Blender sequencer export]
+    K --> L
+    L --> M[Final vertical science Short]
 ```
 
 ## Components and responsibilities

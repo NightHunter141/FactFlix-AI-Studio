@@ -9,7 +9,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Project-In_Development-orange?style=for-the-badge" alt="Project status: In development" />
   <img src="https://img.shields.io/badge/Format-YouTube_Shorts-red?style=for-the-badge" alt="YouTube Shorts" />
-  <img src="https://img.shields.io/badge/Visuals-Blender- blue?style=for-the-badge" alt="Blender" />
+  <img src="https://img.shields.io/badge/3D-Visuals%20with%20Blender-blue?style=for-the-badge" alt="Blender" />
 </p>
 
 ---

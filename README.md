@@ -22,6 +22,7 @@
   <a href="#how-the-workflow-works">Workflow</a> •
   <a href="#creative-direction">Creative direction</a> •
   <a href="#repository-map">Repository map</a> •
+  <a href="#documentation">Documentation</a> •
   <a href="#roadmap">Roadmap</a>
 </p>
 

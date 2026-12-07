@@ -133,6 +133,14 @@ FactFlix-AI-Studio/
 
 The repository currently includes the Jupiter scene-generation script, its Blender project file, and selected visual breakdown images. Private credentials, temporary renders, caches, and unedited production media should stay out of the public repository.
 
+## Documentation
+
+- [Workflow architecture](docs/architecture.md) — how Claude, Gemini narration, the 2D mascot, Blender, captions, and audio finishing fit together.
+- [Jupiter production case study](docs/jupiter-production.md) — the reported scene breakdown, mascot rig, narration, audio, and render settings.
+- [Originality and attribution](docs/originality-and-attribution.md) — what was adapted from the upstream Faceless Shorts skill and what was developed for FactFlix.
+
+The documentation distinguishes session-reported details from independently verified facts and records known reproducibility gaps.
+
 ## Development status
 
 **Active development.** The workflow is being tested and improved through real science-video productions. AI-assisted scripting, Gemini narration, Blender-based visuals, mascot animation, and captioned Shorts are part of the current production approach. Exact automation and available resources can vary between projects.

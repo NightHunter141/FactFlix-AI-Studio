@@ -23,7 +23,7 @@
   <a href="#creative-direction">Creative direction</a> •
   <a href="#repository-map">Repository map</a> •
   <a href="#documentation">Documentation</a> •
-  <a href="#roadmap">Roadmap</a>
+  <a href="#project-direction">Project direction</a>
 </p>
 
 ---
@@ -157,17 +157,15 @@ The documentation distinguishes session-reported details from independently veri
 
 This repository is the public home for the project and its shareable documentation. It does not claim that every part of the production process is a one-click or fully automated system.
 
-## Roadmap
+## Project direction
 
-- [x] Establish the FactFlix AI Studio project and production concept
-- [x] Develop an AI-assisted narration and Blender video workflow
-- [x] Produce short science visualisations with captions and mascot animation
-- [x] Create a dedicated project structure for production resources
-- [ ] Improve reusable Blender scene and animation components
-- [ ] Expand setup and workflow documentation
-- [ ] Publish selected example scripts and prompts
-- [x] Feature the first finished science Short in the README
-- [ ] Add more production screenshots and finished video examples
+FactFlix is an evolving creative-production project rather than a fixed software release. Future work is guided by three priorities:
+
+- **Stronger visual storytelling:** refine Blender scenes, lighting, camera work, animation, and performance while keeping the workflow practical.
+- **Clearer production documentation:** explain the tools, project files, and important production steps accurately, including limitations and setup requirements.
+- **A richer public showcase:** add selected finished Shorts, scene breakdowns, and reusable examples when they are ready to share.
+
+These are broad project priorities, not a release schedule or a checklist of personal tasks. The focus may change as new videos are produced.
 
 ## Contributing
 

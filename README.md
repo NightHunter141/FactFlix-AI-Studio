@@ -1,100 +1,142 @@
 # FactFlix AI Studio
 
 <p align="center">
-  <strong>Turning fascinating science into cinematic short videos.</strong>
-  <br />
-  An AI-assisted production workflow combining research, Hindi narration, Blender animation and English captions.
+  <img src="assets/factflix-banner.svg" alt="FactFlix — AI-powered science shorts" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Project-In_Development-orange?style=for-the-badge" alt="Project status: In development" />
-  <img src="https://img.shields.io/badge/Format-YouTube_Shorts-red?style=for-the-badge" alt="YouTube Shorts" />
-  <img src="https://img.shields.io/badge/3D-Visuals%20with%20Blender-blue?style=for-the-badge" alt="Blender" />
+  <strong>Turning fascinating science into cinematic stories.</strong><br />
+  An AI-assisted workflow for producing short, engaging science videos.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Active%20Development-0ea5e9?style=for-the-badge" alt="Active development" />
+  <img src="https://img.shields.io/badge/Format-YouTube%20Shorts-ff0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Shorts" />
+  <img src="https://img.shields.io/badge/3D-Blender-f5792a?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
+  <img src="https://img.shields.io/badge/Voice-Google%20Gemini-4285f4?style=for-the-badge&logo=google&logoColor=white" alt="Google Gemini" />
+</p>
+
+<p align="center">
+  <a href="#the-idea">The idea</a> •
+  <a href="#how-the-workflow-works">Workflow</a> •
+  <a href="#creative-direction">Creative direction</a> •
+  <a href="#repository-map">Repository map</a> •
+  <a href="#roadmap">Roadmap</a>
 </p>
 
 ---
 
-## Overview
+## The idea
 
-**FactFlix AI Studio** is an experimental AI-assisted video production project focused on making science and interesting facts easier to understand through short, visually engaging stories.
+**FactFlix AI Studio** is an experimental AI-assisted production project focused on turning surprising science questions and fascinating facts into short, visually engaging videos.
 
-The workflow brings together AI-assisted research and scripting, Hindi text-to-speech narration, animated scientific visualisations, a recurring 2D mascot, and English captions. Blender is used to build and animate scenes and assemble the final vertical video.
+The workflow combines AI-assisted research and scripting, Hindi narration, Blender-built scientific visualisations, an original recurring 2D mascot, and English captions. The aim is to make complex or surprising ideas feel clear, cinematic, and entertaining in a short viewing session.
 
-The goal is not simply to generate videos automatically. It is to create **engaging science stories** with strong hooks, clear explanations, cinematic visuals and efficient production.
+> Curiosity is the hook. Science is the story. Visuals make it memorable.
 
-## Production pipeline
-
-The current workflow moves from a topic idea to a finished short:
+## How the workflow works
 
 ```mermaid
 flowchart TD
-    A[Science topic or idea] --> B[Research and script]
-    B --> C[Hindi narration]
-    C --> D[Blender scene creation]
-    D --> E[Animation and 2D mascot]
-    E --> F[English captions and sound]
-    F --> G[Final vertical video]
+    A["💡 Topic / science question"] --> B["Research & script"]
+    B --> C["Hindi narration · Gemini TTS"]
+    C --> D["Blender scene building"]
+    D --> E["Animation & 2D mascot"]
+    E --> F["English captions & sound"]
+    F --> G["📱 Final vertical Short"]
+    style A fill:#172554,stroke:#38bdf8,color:#fff
+    style G fill:#3b0764,stroke:#c084fc,color:#fff
 ```
 
-1. **Choose a topic** — Start with a surprising scientific question or fact.
-2. **Research and write** — Develop an accurate, concise script with a strong opening and clear payoff.
-3. **Generate narration** — Create Hindi voiceover using Google Gemini text-to-speech.
-4. **Build the visuals** — Create scientific environments, objects and explanations in Blender.
-5. **Animate and explain** — Use purposeful camera movement, scene transitions and the 2D channel mascot.
-6. **Finish the short** — Synchronise English captions, narration and sound, then render the final video.
+| Stage | What happens |
+| --- | --- |
+| **01 · Discover** | Choose a surprising science topic with a strong curiosity hook. |
+| **02 · Explain** | Research the idea and shape it into a concise, accurate script. |
+| **03 · Narrate** | Generate Hindi voiceover using Google Gemini text-to-speech. |
+| **04 · Visualise** | Build environments, objects, and scientific explanations in Blender. |
+| **05 · Animate** | Add purposeful camera movement, scene changes, and the original 2D mascot. |
+| **06 · Finish** | Synchronise English captions, narration, and sound; render the vertical video. |
 
 ## Creative direction
 
-- **Short-form storytelling:** typically around 30–35 seconds, designed for vertical viewing.
-- **Cinematic science visuals:** use 3D when it helps explain the idea or makes the moment more compelling.
-- **A consistent 2D mascot:** keep the mascot's original 2D artwork and use it as an animated guide within the 3D scenes.
-- **Viewer retention:** lead with curiosity, keep each scene purposeful and finish with a memorable reveal.
-- **Scientific clarity:** make the visuals exciting without misrepresenting the science.
-- **Efficient production:** favour reusable workflows and practical scene techniques over unnecessarily heavy effects.
+- **Short and focused:** usually around 30–35 seconds, in a vertical Shorts format.
+- **Cinematic, not cluttered:** use 3D when it makes the science easier to understand or the moment more exciting.
+- **Keep the mascot 2D:** preserve the original mascot artwork while integrating it into the 3D world.
+- **Designed for retention:** open with a strong question, keep scenes moving with purpose, and deliver a satisfying reveal.
+- **Science first:** exciting visuals should support the facts, not distort them.
+- **Efficient production:** favour practical, reusable techniques over unnecessarily heavy scenes and effects.
 
 ## Technology
 
-| Technology | Role |
+<p>
+  <img src="https://img.shields.io/badge/Claude_AI-6B5B95?style=flat-square" alt="Claude AI" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Google_Gemini_TTS-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Gemini TTS" />
+  <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender" />
+  <img src="https://img.shields.io/badge/MCP-444444?style=flat-square" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+</p>
+
+| Tool | Role in the project |
 | --- | --- |
-| **Claude AI** | Research assistance, scripting and production orchestration |
+| **Claude AI** | Research assistance, scripting, and production orchestration |
 | **Python** | Automation and production utilities |
 | **Google Gemini TTS** | Hindi narration generation |
-| **Blender** | 3D environments, animation, visualisation and video production |
-| **Model Context Protocol (MCP)** | Connecting the AI workflow with creative tools |
+| **Blender** | 3D environments, animation, and video production |
+| **Model Context Protocol (MCP)** | Connecting AI workflows with creative tools |
 | **FFmpeg** | Audio and video processing |
+
+## Repository map
+
+The repository is organised around the main parts of the production workflow:
+
+```text
+FactFlix-AI-Studio/
+├── automation/   # Workflow automation resources
+├── blender/
+│   ├── assets/   # Blender asset resources
+│   ├── scenes/   # Scene-related resources
+│   └── scripts/  # Blender scripts
+├── docs/         # Project documentation
+├── examples/    # Example resources
+├── prompts/     # Production prompts
+├── screenshots/ # Visual references and screenshots
+├── tts/          # Text-to-speech resources
+├── video/        # Video production resources
+├── assets/       # Repository artwork
+└── README.md
+```
+
+Folder contents will be documented as shareable implementation files are added. Local production assets, generated media, and private credentials should not be committed unless they are intentionally prepared for public release.
 
 ## Development status
 
-**Active development.** The workflow is being tested and improved through real science-video projects. Blender-based production, narration, captions and mascot animation are part of the ongoing workflow; individual capabilities and automation may vary by project.
+**Active development.** The workflow is being tested and improved through real science-video productions. AI-assisted scripting, Gemini narration, Blender-based visuals, mascot animation, and captioned Shorts are part of the current production approach. Exact automation and available resources can vary between projects.
 
-This repository is currently the public project home and documentation. Production scripts, assets and other implementation files will be added when they are ready to be shared. No private credentials, API keys or personal production assets should be committed.
+This repository is the public home for the project and its shareable documentation. It does not claim that every part of the production process is a one-click or fully automated system.
 
 ## Roadmap
 
 - [x] Establish the FactFlix AI Studio project and production concept
-- [x] Develop a working AI-assisted narration and Blender video workflow
-- [x] Produce short-form science visualisations with synchronised captions
+- [x] Develop an AI-assisted narration and Blender video workflow
+- [x] Produce short science visualisations with captions and mascot animation
+- [x] Create a dedicated project structure for production resources
 - [ ] Improve reusable Blender scene and animation components
-- [ ] Expand technical documentation and setup instructions
-- [ ] Publish shareable example scripts and project resources
-- [ ] Add selected screenshots and video examples
-
-## Repository contents
-
-At the moment, this repository contains the project README. As shareable code and documentation are prepared, this section will be updated to describe the actual files and folders.
+- [ ] Expand setup and workflow documentation
+- [ ] Publish selected example scripts and prompts
+- [ ] Add approved screenshots and finished video examples
 
 ## Contributing
 
-Suggestions, bug reports and ideas are welcome. If you open an issue, please include enough detail to reproduce the problem or understand the proposed improvement.
+Ideas, suggestions, and bug reports are welcome. When opening an issue, include enough context to explain the suggestion or reproduce the problem.
 
-Before contributing, do not include API keys, access tokens, private media, or other sensitive files.
+Please do not commit API keys, access tokens, private media, or other sensitive files.
 
-## Author
+## Project
 
-**[NightHunter141](https://github.com/NightHunter141)**
-
----
+**Maintainer:** [NightHunter141](https://github.com/NightHunter141)  
+**Repository:** [FactFlix-AI-Studio](https://github.com/NightHunter141/FactFlix-AI-Studio)
 
 <p align="center">
-  <sub>Built with curiosity, AI, Python and Blender.</sub>
+  <sub>Built with curiosity, AI, Python, and Blender. 🚀</sub>
 </p>

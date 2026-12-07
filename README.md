@@ -18,6 +18,7 @@
 
 <p align="center">
   <a href="#the-idea">The idea</a> •
+  <a href="#featured-production">Featured production</a> •
   <a href="#how-the-workflow-works">Workflow</a> •
   <a href="#creative-direction">Creative direction</a> •
   <a href="#repository-map">Repository map</a> •
@@ -33,6 +34,28 @@
 The workflow combines AI-assisted research and scripting, Hindi narration, Blender-built scientific visualisations, an original recurring 2D mascot, and English captions. The aim is to make complex or surprising ideas feel clear, cinematic, and entertaining in a short viewing session.
 
 > Curiosity is the hook. Science is the story. Visuals make it memorable.
+
+
+## Featured production
+
+### What Would Happen If You Fell Into Jupiter?
+
+<p align="center">
+  <a href="https://youtube.com/shorts/4AmP5vV2qSw">
+    <img src="https://img.youtube.com/vi/4AmP5vV2qSw/maxresdefault.jpg" alt="What Would Happen If You Fell Into Jupiter? — FactFlix Blender Short" width="80%" />
+  </a>
+</p>
+
+A cinematic science Short exploring the extreme conditions inside Jupiter. Created as part of the FactFlix production workflow, combining Blender visuals, Hindi narration, English captions, and the recurring 2D mascot.
+
+<p align="center">
+  <a href="https://youtube.com/shorts/4AmP5vV2qSw"><strong>▶ Watch the Jupiter Short on YouTube</strong></a>
+  <br />
+  <sub>Planned YouTube release: 12 December 2026</sub>
+</p>
+
+This project is an example of the visual direction FactFlix aims for: engaging scientific storytelling, purposeful animation, and cinematic 3D environments.
+
 
 ## How the workflow works
 

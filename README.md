@@ -10,10 +10,15 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Active%20Development-0ea5e9?style=for-the-badge" alt="Active development" />
-  <img src="https://img.shields.io/badge/Format-YouTube%20Shorts-ff0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Shorts" />
-  <img src="https://img.shields.io/badge/3D-Blender-f5792a?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
-  <img src="https://img.shields.io/badge/Voice-Google%20Gemini-4285f4?style=for-the-badge&logo=google&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Project-Active%20Development-16a34a?style=for-the-badge" alt="Project status: active development" />
+  <img src="https://img.shields.io/badge/Content-YouTube%20Shorts-ff0033?style=for-the-badge&logo=youtube&logoColor=white" alt="Content format: YouTube Shorts" />
+  <img src="https://img.shields.io/badge/Focus-AI%20Science%20Videos-6d5dfc?style=for-the-badge" alt="Project focus: AI-assisted science videos" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/stars/NightHunter141/FactFlix-AI-Studio?style=flat-square&label=GitHub%20stars" alt="GitHub stars" />
+  <img src="https://img.shields.io/github/forks/NightHunter141/FactFlix-AI-Studio?style=flat-square&label=Forks" alt="GitHub forks" />
+  <img src="https://img.shields.io/github/last-commit/NightHunter141/FactFlix-AI-Studio/main?style=flat-square&label=Last%20updated" alt="Last updated" />
 </p>
 
 <p align="center">
@@ -101,10 +106,9 @@ If GitHub cannot display the Mermaid diagram, the six-stage table above provides
 <p>
   <img src="https://img.shields.io/badge/Claude_AI-6B5B95?style=flat-square" alt="Claude AI" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Google_Gemini_TTS-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Gemini TTS" />
-  <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender" />
-  <img src="https://img.shields.io/badge/MCP-444444?style=flat-square" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/Google_Gemini_TTS-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Gemini text-to-speech" />
+  <img src="https://img.shields.io/badge/Blender_5.3-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender 5.3" />
+  <img src="https://img.shields.io/badge/Model_Context_Protocol-MCP-444444?style=flat-square" alt="Model Context Protocol" />
 </p>
 
 | Tool | Role in the project |

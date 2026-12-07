@@ -51,7 +51,7 @@ A cinematic science Short exploring the extreme conditions inside Jupiter. Creat
 <p align="center">
   <a href="https://youtube.com/shorts/4AmP5vV2qSw"><strong>▶ Watch the Jupiter Short on YouTube</strong></a>
   <br />
-  <sub>Planned YouTube release: 12 December 2026</sub>
+  <sub>Published on YouTube · 7 December 2026</sub>
 </p>
 
 This project is an example of the visual direction FactFlix aims for: engaging scientific storytelling, purposeful animation, and cinematic 3D environments.
@@ -147,7 +147,8 @@ This repository is the public home for the project and its shareable documentati
 - [ ] Improve reusable Blender scene and animation components
 - [ ] Expand setup and workflow documentation
 - [ ] Publish selected example scripts and prompts
-- [ ] Add approved screenshots and finished video examples
+- [x] Feature the first finished science Short in the README
+- [ ] Add more production screenshots and finished video examples
 
 ## Contributing
 

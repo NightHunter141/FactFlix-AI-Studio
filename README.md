@@ -1,7 +1,7 @@
 # FactFlix AI Studio
 
 <p align="center">
-  <img src="assets/factflix-banner.svg" alt="FactFlix — AI-powered science shorts" width="100%" />
+  <img src="FactFlix%20AI%20Studio%20Neon%20Animation.gif" alt="FactFlix — animated AI-powered science shorts banner" width="100%" />
 </p>
 
 <p align="center">

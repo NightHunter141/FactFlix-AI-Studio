@@ -16,12 +16,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/NightHunter141/FactFlix-AI-Studio?style=flat-square&label=GitHub%20stars" alt="GitHub stars" />
-  <img src="https://img.shields.io/github/forks/NightHunter141/FactFlix-AI-Studio?style=flat-square&label=Forks" alt="GitHub forks" />
-  <img src="https://img.shields.io/github/last-commit/NightHunter141/FactFlix-AI-Studio/main?style=flat-square&label=Last%20updated" alt="Last updated" />
-</p>
-
-<p align="center">
   <a href="#the-idea">The idea</a> •
   <a href="#featured-production">Featured production</a> •
   <a href="#how-the-workflow-works">Workflow</a> •

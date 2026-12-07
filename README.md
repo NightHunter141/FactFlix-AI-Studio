@@ -62,14 +62,18 @@ This project is an example of the visual direction FactFlix aims for: engaging s
 
 ```mermaid
 flowchart TD
-    A["💡 Topic / science question"] --> B["Research & script"]
-    B --> C["Hindi narration · Gemini TTS"]
-    C --> D["Blender scene building"]
-    D --> E["Animation & 2D mascot"]
-    E --> F["English captions & sound"]
-    F --> G["📱 Final vertical Short"]
-    style A fill:#172554,stroke:#38bdf8,color:#fff
-    style G fill:#3b0764,stroke:#c084fc,color:#fff
+    A[Topic and supplied mascot artwork] --> B[Research and script]
+    B --> C[Hindi narration with Gemini TTS]
+    C --> D[Speech and pause timing]
+    B --> E[Blender scene design]
+    A --> F[Prepare the 2D mascot]
+    D --> G[English caption timing]
+    E --> H[Animation and scene assembly]
+    F --> H
+    G --> I[Audio and caption finishing]
+    H --> I
+    C --> I
+    I --> J[Final vertical science Short]
 ```
 
 | Stage | What happens |
@@ -80,6 +84,8 @@ flowchart TD
 | **04 · Visualise** | Build environments, objects, and scientific explanations in Blender. |
 | **05 · Animate** | Add purposeful camera movement, scene changes, and the original 2D mascot. |
 | **06 · Finish** | Synchronise English captions, narration, and sound; render the vertical video. |
+
+If GitHub cannot display the Mermaid diagram, the six-stage table above provides the same workflow in a readable format. The diagram is intentionally kept to basic Mermaid flowchart syntax for compatibility.
 
 ## Creative direction
 
@@ -124,6 +130,10 @@ FactFlix-AI-Studio/
 │   │   └── Jupiter_Fall_FactFlix.blend
 │   └── scripts/
 │       └── 03_jupiter_scenes.py
+├── docs/
+│   ├── architecture.md
+│   ├── jupiter-production.md
+│   └── originality-and-attribution.md
 ├── screenshots/
 │   ├── jupiter-final-visuals.jpg
 │   └── jupiter-scene-breakdown.jpg

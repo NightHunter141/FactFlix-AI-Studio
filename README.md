@@ -1,7 +1,7 @@
 # FactFlix AI Studio
 
 <p align="center">
-  <img src="FactFlix%20AI%20Studio%20Neon%20Animation.gif" alt="FactFlix — animated AI-powered science shorts banner" width="100%" />
+  <img src="assets/factflix-animated-banner.gif" alt="FactFlix — animated AI-powered science shorts banner" width="100%" />
 </p>
 
 <p align="center">
@@ -115,22 +115,22 @@ The repository is organised around the main parts of the production workflow:
 
 ```text
 FactFlix-AI-Studio/
-├── automation/   # Workflow automation resources
+├── assets/
+│   ├── factflix-animated-banner.gif
+│   └── factflix-banner.svg
 ├── blender/
-│   ├── assets/   # Blender asset resources
-│   ├── scenes/   # Scene-related resources
-│   └── scripts/  # Blender scripts
-├── docs/         # Project documentation
-├── examples/    # Example resources
-├── prompts/     # Production prompts
-├── screenshots/ # Visual references and screenshots
-├── tts/          # Text-to-speech resources
-├── video/        # Video production resources
-├── assets/       # Repository artwork
+│   ├── scenes/
+│   │   └── Jupiter_Fall_FactFlix.blend
+│   └── scripts/
+│       └── 03_jupiter_scenes.py
+├── screenshots/
+│   ├── jupiter-final-visuals.jpg
+│   └── jupiter-scene-breakdown.jpg
+├── .gitignore
 └── README.md
 ```
 
-Folder contents will be documented as shareable implementation files are added. Local production assets, generated media, and private credentials should not be committed unless they are intentionally prepared for public release.
+The repository currently includes the Jupiter scene-generation script, its Blender project file, and selected visual breakdown images. Private credentials, temporary renders, caches, and unedited production media should stay out of the public repository.
 
 ## Development status
 

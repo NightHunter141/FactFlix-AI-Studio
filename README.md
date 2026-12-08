@@ -35,7 +35,6 @@ The workflow combines AI-assisted research and scripting, Hindi narration, Blend
 
 > Curiosity is the hook. Science is the story. Visuals make it memorable.
 
-
 ## Featured production
 
 ### What Would Happen If You Fell Into Jupiter?
@@ -55,7 +54,6 @@ A cinematic science Short exploring the extreme conditions inside Jupiter. Creat
 </p>
 
 This project is an example of the visual direction FactFlix aims for: engaging scientific storytelling, purposeful animation, and cinematic 3D environments.
-
 
 ## How the workflow works
 
@@ -78,13 +76,13 @@ flowchart TD
 | Stage | What happens |
 | --- | --- |
 | **01 · Discover** | Choose a surprising science topic with a strong curiosity hook. |
-| **02 · Explain** | Research the idea and shape it into a concise, accurate script. |
+| **02 · Explain** | Research the idea and shape it into a concise script. |
 | **03 · Narrate** | Generate Hindi voiceover using Google Gemini text-to-speech. |
 | **04 · Visualise** | Build environments, objects, and scientific explanations in Blender. |
 | **05 · Animate** | Add purposeful camera movement, scene changes, and the original 2D mascot. |
 | **06 · Finish** | Synchronise English captions, narration, and sound; render the vertical video. |
 
-If GitHub cannot display the Mermaid diagram, the six-stage table above provides the same workflow in a readable format. The diagram is intentionally kept to basic Mermaid flowchart syntax for compatibility.
+If GitHub cannot display the Mermaid diagram, the six-stage table above provides the same workflow in a readable format.
 
 ## Creative direction
 
@@ -116,16 +114,16 @@ If GitHub cannot display the Mermaid diagram, the six-stage table above provides
 
 ## Repository map
 
-The repository is organised around the main parts of the production workflow:
-
 ```text
 FactFlix-AI-Studio/
 ├── assets/
 │   ├── factflix-animated-banner.gif
 │   └── factflix-banner.svg
 ├── blender/
+│   ├── audio/
+│   │   └── jupiter_fall_narration_v2.wav
 │   ├── scenes/
-│   │   └── Jupiter_Fall_FactFlix.blend
+│   │   └── Jupiter_Fall_Demo.blend
 │   └── scripts/
 │       └── 03_jupiter_scenes.py
 ├── docs/
@@ -139,13 +137,14 @@ FactFlix-AI-Studio/
 └── README.md
 ```
 
-The repository currently includes the Jupiter scene-generation script, its Blender project file, and selected visual breakdown images. Private credentials, temporary renders, caches, and unedited production media should stay out of the public repository.
+The public Blender demo is a mascot-free version prepared for sharing. The original mascot artwork and its source assets remain private. The Blender file is a selected project example, not a guarantee that every production dependency or the complete one-click workflow is included.
 
 ## Documentation
 
 - [Workflow architecture](docs/architecture.md) — how Claude, Gemini narration, the 2D mascot, Blender, captions, and audio finishing fit together.
 - [Jupiter production case study](docs/jupiter-production.md) — the reported scene breakdown, mascot rig, narration, audio, and render settings.
 - [Originality and attribution](docs/originality-and-attribution.md) — what was adapted from the upstream Faceless Shorts skill and what was developed for FactFlix.
+- [Blender files](blender/README.md) — notes on the public Blender demo, narration asset, and scene-building script.
 
 The documentation distinguishes session-reported details from independently verified facts and records known reproducibility gaps.
 

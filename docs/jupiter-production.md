@@ -75,7 +75,7 @@ The session report says Python/NumPy generated the sound mix. Elements included 
 | Frame rate | 30 FPS |
 | Frame count | 1,050 |
 | Duration | 35 seconds |
-| Final render samples | 10 TAA samples |
+| Final render samples | 12 TAA samples (as set by the published scene-generation script) |
 | Video | H.264 MP4 |
 | Audio | AAC, 192 kbps |
 

@@ -37,7 +37,7 @@ The interior sequence is a scientific visualisation, not a literal camera view o
 
 ## Mascot system
 
-The session report describes a flat 2D mascot assembled from the supplied artwork:
+The original production session report describes a flat 2D mascot assembled from supplied private artwork:
 
 - The artwork was separated into 21 visual layers.
 - A 23-bone rig was created.
@@ -47,6 +47,8 @@ The session report describes a flat 2D mascot assembled from the supplied artwor
 
 The character remained 2D. Some hidden artwork areas had to be reconstructed to allow separate movement of body parts. The additional mouth and finger drawings should be treated as new production artwork, not as elements present in the original mascot image.
 
+**Privacy note:** the public Blender demo at `blender/scenes/Jupiter_Fall_Demo.blend` was prepared without the original mascot artwork. The mascot's source artwork and rig assets are not included in this repository.
+
 The audit did not independently review the final MP4 animation, so the details above describe the session's build and inspection notes.
 
 ## Narration and captions
@@ -55,7 +57,7 @@ The voice action used was `lcl-factflix-audio-generate_hindi_voiceover`, describ
 
 `jupiter_fall_narration_v2.wav`
 
-The WAV header was reported as 24 kHz, mono, 16-bit.
+The WAV header was reported as 24 kHz, mono, 16-bit. A copy is included at `blender/audio/jupiter_fall_narration_v2.wav`.
 
 English captions were built as Blender text objects. The session report says speech segments were detected using 20 ms RMS windows and pauses of at least 0.14 seconds. Caption cue timing was then assigned manually to phrase segments. This is phrase-level timing, not forced word alignment, and no Whisper transcription/alignment was used.
 
@@ -87,16 +89,17 @@ The report specifically flags the Great Red Spot comparison wording and the “E
 
 ## Verification limits
 
-The later audit did not watch or listen to the final MP4. It also did not independently verify every scene, audio level, or mascot movement by reviewing the finished video. The production details in this document are therefore attributed to the original session report rather than represented as a fresh independent QA pass.
+The later audit did not watch or listen to the final MP4. It also did not independently verify every scene, audio level, or mascot movement by reviewing the finished video. The public Blender file has been uploaded to GitHub, but its internal contents have not been independently opened and checked in Blender as part of this repository update. The production details in this document are therefore attributed to the original session report rather than represented as a fresh independent QA pass.
 
 ## Files currently published in this repository
 
-- `blender/scenes/Jupiter_Fall_FactFlix.blend`
+- `blender/scenes/Jupiter_Fall_Demo.blend` — mascot-free public showcase copy
+- `blender/audio/jupiter_fall_narration_v2.wav` — companion narration audio
 - `blender/scripts/03_jupiter_scenes.py`
 - `screenshots/jupiter-final-visuals.jpg`
 - `screenshots/jupiter-scene-breakdown.jpg`
 
-The session report lists additional companion scripts, rig assets, WAV files, render frames, and QA outputs, but those were not present in the repository tree checked for this documentation update. This repository is consequently a showcase and partial project archive, not a fully reproducible Jupiter build.
+The session report lists additional companion scripts, rig assets, render frames, and QA outputs, but those are not all present in the repository. This repository is consequently a showcase and partial project archive, not a fully reproducible Jupiter build.
 
 ## Watch
 

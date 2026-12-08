@@ -1,15 +1,23 @@
-﻿# Python
+# Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
 
-# Blender
+# Blender backup and autosave files
 *.blend1
 *.blend2
-*.blend@ 
+*.blend@
+*.blend~
 
-# Environment and secrets
+# Generated Blender renders and caches
+blender/renders/
+blender/cache/
+*.exr
+*.tmp
+*.log
+
+# Environment files and credentials
 .env
 .env.*
 !.env.example
@@ -17,8 +25,6 @@ venv/
 *credentials*
 *api_key*
 
-# Temporary files
-*.tmp
-*.log
+# OS files
 .DS_Store
 Thumbs.db
